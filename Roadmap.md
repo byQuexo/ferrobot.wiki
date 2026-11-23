@@ -64,7 +64,7 @@ tested against fakes on a machine without KVM.
 ## OTEL 
 | Phase | Status | Notes |
 | --- | --- | --- |
-| OTEL exporter endpoint | in progress | OTEL exporter to observe agents work locally using Pheonix, LangFuse etc.
+| OTEL exporter endpoint | in progress | OTEL exporter to observe agents locally using Pheonix, LangFuse etc.
 
 
 ## Product
