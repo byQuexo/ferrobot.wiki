@@ -41,7 +41,8 @@ skipped** (left out on purpose).
 | L2 Bedrock and Vertex | partial | Written; request shapes checked by capture. No call to AWS or Google Cloud yet. |
 | L3 Codex driver and ChatGPT sign-in | done | A live turn ran against Ollama's Responses API. No OpenAI key used; a real ChatGPT sign-in was never tried. |
 | L4 ACP driver (Gemini CLI) | done | Tested against a fake Gemini API only. |
-| L5 Claude subscription sign-in | use anthropic own oauth flow through the cli
+| L5 Claude subscription sign-in | in progress | use anthropic own oauth flow through the cli
+| L6 xAI | in progress | Add xAI model Family 
 
 ## Firecracker and sleep
 
