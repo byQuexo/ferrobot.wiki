@@ -41,8 +41,7 @@ skipped** (left out on purpose).
 | L2 Bedrock and Vertex | partial | Written; request shapes checked by capture. No call to AWS or Google Cloud yet. |
 | L3 Codex driver and ChatGPT sign-in | done | A live turn ran against Ollama's Responses API. No OpenAI key used; a real ChatGPT sign-in was never tried. |
 | L4 ACP driver (Gemini CLI) | done | Tested against a fake Gemini API only. |
-| L5 Claude subscription sign-in | in progress | use anthropic own oauth flow through the cli
-| L6 xAI | in progress | Add xAI model Family 
+| L5 Claude subscription | done, opt-in | No sign-in inside ferrobot: a Claude Code (your own login) provider runs your own, logged-in `claude` CLI on the host. Live on macOS; Windows never. |
 
 ## Firecracker and sleep
 
@@ -60,12 +59,6 @@ tested against fakes on a machine without KVM.
 | F4c Archive to object storage | done for Docker | Encrypted at rest, restored on wake. The Firecracker archive depends on F4b. |
 | F4d Move warm agents to cold under memory pressure | open | Optional. |
 | F5 Image pipeline and KVM tests | partial | The rootfs build script exists; no KVM runner in CI. |
-
-## OTEL 
-| Phase | Status | Notes |
-| --- | --- | --- |
-| OTEL exporter endpoint | in progress | OTEL exporter to observe agents locally using Pheonix, LangFuse etc.
-
 
 ## Product
 
@@ -85,6 +78,9 @@ tested against fakes on a machine without KVM.
 | Phase | Status | Notes |
 | --- | --- | --- |
 | v0.1.0 | done | Desktop downloads for macOS (universal) and Windows (x64) that bundle the daemon; the Windows installer has had little testing. |
+| v0.1.1 | done | Codex setup help, key links per provider, and the reason under a message that was not delivered. |
+| v0.1.2 | done | The first-run setup shows the ChatGPT sign-in for Codex once. |
+| v0.1.3 | done | Opt-in Claude Code (your own login): your own claude CLI and subscription, on the host. |
 
 Ideas beyond this list are on [[Ideas]].
 
