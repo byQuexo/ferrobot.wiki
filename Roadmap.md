@@ -61,6 +61,12 @@ tested against fakes on a machine without KVM.
 | F4d Move warm agents to cold under memory pressure | open | Optional. |
 | F5 Image pipeline and KVM tests | partial | The rootfs build script exists; no KVM runner in CI. |
 
+## OTEL 
+| Phase | Status | Notes |
+| --- | --- | --- |
+| OTEL exporter endpoint | in progress | OTEL exporter to observe agents work locally using Pheonix, LangFuse etc.
+
+
 ## Product
 
 | Phase | Status | Notes |
